@@ -21,3 +21,11 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+# E: PEP8格式错误 | F: 逻辑与未用变量 | I: import自动排序 | B: 常见Bug陷阱 | UP: 现代Python语法升级
+select = ["E", "F", "I", "B", "UP"]
